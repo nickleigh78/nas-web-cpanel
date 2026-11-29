@@ -29,7 +29,7 @@ git or in the catalog. NAS/DSM container operations are Nick's; CC authors files
 commits, pushes, and (for the panel) writes code.
 
 Remotes: **GitHub** `github.com/nickleigh78/nas-web-cpanel` (agile PM lives here), and since 29 Nov 2026 a
-**NAS copy** like every other repo (`ssh://nickleigh@spike-chilli.local/volume1/git/nas-web-cpanel.git`, remote
-`nas`). `origin` has both as push URLs, so one `git push` updates both (set on the Mini and the MacBook).
+**NAS copy** like every other repo (the NAS's git folder; remote `nas`). `origin` has both as push URLs, so one
+`git push` updates both (set on the Mini and the MacBook).
 Sensitive data stays off GitHub (catalog carries no secrets — only images + env
 placeholders).
