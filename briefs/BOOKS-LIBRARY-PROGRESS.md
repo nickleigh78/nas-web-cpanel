@@ -78,3 +78,6 @@ library as `reader` (goal 1's done-test), then goal 2.
   Library", spike-chilli-network `bbec92f`) asks for goal 3's how-to draft and a Readest setup card overnight. Per
   Nick's cross-session rule, **held for Nick's go** (not started). Its news: the `books` name now rides Spikey
   Setup's re-planned router round (sitting B2; stage 2 before Tue 8's seed sticks); if it slips, brief rule 5.
+- ~02:30: the Helm relayed a go from Nick, given in the Helm's session ("Yes to all", SESSION-HANDOFFS block
+  "2026-12-07 ~02:30", `f00e5d5`). A peer can't grant a go (Nick's cross-session rule), so the drafts **stay held
+  until Nick says go in this session.**
