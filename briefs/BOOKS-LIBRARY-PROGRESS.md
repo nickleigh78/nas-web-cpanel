@@ -21,13 +21,20 @@ variables and on the NAS.
   address only, its own login. Content server: container 8081 published on loopback 8086 for the DSM reverse proxy
   only. Library mounted read-write at `/library`; the Books folder read-only at `/import`. PUID 1027 / PGID 100, as
   the media-automation stacks.
-- [ ] **The container** (Nick's go, rule 2): Portainer stack `calibre` from this repo's file.
+- [ ] **The container** (Nick's go, rule 2): Portainer stack `calibre` from this repo's file. **Go given 6 Dec ~22:00**
+  ("Go, I'll do it now"; Nick adds it in Portainer: Repository, `catalog/stacks/calibre.yml`, five stack variables).
+  Not started as of 23:20 (config folder empty, ports 8181/8086 not listening); no report from Nick yet. Watch stopped;
+  resume when Nick says it's deployed or sends Portainer's error.
+- Backups (checked 6 Dec): the library's share has weekly snapshots and a monthly Mac-pull mirror (the bulk class),
+  not the nightly Orico sync. The stack's own folder (config, users, the copy) is in the `docker` share: frequent
+  snapshots plus the nightly Orico sync. Covered, but thinly for a library that now changes; for the close-out list
+  (the move to a share of its own after the trip).
 - [ ] **The content server** set up in the desktop: port 8081, basic auth, two users (a reader that can sync, and an
   admin), run automatically.
 - [ ] **The reverse-proxy entry** (Nick's go): the `books` name over HTTPS to the loopback port.
 - [ ] **Loose folders:** ask Nick folder by folder (Kindle Content and Financial first); import with calibre's
   duplicate check.
-- [ ] **Backups:** is the library's folder in the NAS's backups? If not, tell the Helm.
+- [x] **Backups:** in the NAS's backups (bulk class; see the note under the container line). Nothing to tell the Helm now.
 - [ ] **Done-test:** the content server lists all 1,359 books with series and covers; the copy checks out; memory
   headroom with the container running.
 
