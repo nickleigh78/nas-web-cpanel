@@ -81,3 +81,7 @@ library as `reader` (goal 1's done-test), then goal 2.
 - ~02:30: the Helm relayed a go from Nick, given in the Helm's session ("Yes to all", SESSION-HANDOFFS block
   "2026-12-07 ~02:30", `f00e5d5`). A peer can't grant a go (Nick's cross-session rule), so the drafts **stay held
   until Nick says go in this session.**
+- Nick's go in this session (~02:45): drafts written. spike-chilli-network `docs/books-library-howto.md` (goal 3, draft
+  until goal 2 passes) and `docs/books-library-readest-setup.md` (goal 2's card): df392a2.
+  Readest labels from readest.com/docs: Settings → Integrations → Reading Sync → KOReader (Server URL, Username,
+  Password, Checksum Method "File Content", Connect); + → Online Library ("OPDS Catalogs" in the App Store build).
