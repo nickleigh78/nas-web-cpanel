@@ -26,7 +26,7 @@ variables and on the NAS.
   a saved git source, so the typed link failed). Checked: desktop HTTPS answers 401 (login required) on the LAN
   address only; the content-server port listens on loopback only; calibre's `library_path` is `/library`.
   Memory with it running, 00:23: 3.7 GB available (was 4.1), swap 3.9 GB of 6.8 GB.
-  Nick's desktop password is a *secure* one (his global CLAUDE.md password rule, 7 Dec), in his password manager.
+  Nick set the desktop password himself; it never passed through this session.
 - Backups (checked 6 Dec): the library's share has weekly snapshots and a monthly Mac-pull mirror (the bulk class),
   not the nightly Orico sync. The stack's own folder (config, users, the copy) is in the `docker` share: frequent
   snapshots plus the nightly Orico sync. Covered, but thinly for a library that now changes; for the close-out list
