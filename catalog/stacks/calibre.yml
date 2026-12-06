@@ -9,7 +9,10 @@
 #   - calibre's content server, started from that desktop (Preferences -> Sharing over the net, port
 #     8081, basic auth, run automatically): OPDS at /opds, the web reader, and KOReader progress sync
 #     at /kosync (calibre 9.18 and later). Published on the NAS's loopback only, so the one way in is
-#     the DSM reverse proxy over HTTPS.
+#     the DSM reverse proxy over HTTPS. Set Advanced -> "The interface on which to listen" to 0.0.0.0:
+#     calibre's default (all IPv6 + IPv4) leaves nothing listening at the container's address here, and
+#     the loopback port then resets every connection (found 7 Dec 2026).
+#     The welcome wizard adds calibre's Quick Start Guide to the library; its server page there stays off.
 #
 # One writer: only this container writes metadata.db. Never open the library from desktop calibre
 # over SMB. The Books folder is mounted read-only at /import, so importing loose folders copies books
