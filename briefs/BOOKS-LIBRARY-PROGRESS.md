@@ -42,12 +42,21 @@ variables and on the NAS.
   address, port 8081). Checked from the NAS, 01:21: `/opds`, `/ajax/*`, covers, `/interface-data`, `/mobile`,
   `/browse` answer 401 with `WWW-Authenticate: Basic`; `/kosync/*` answers 401; a wrong login gets 401; `/` serves
   only the empty web-app shell (no library data). The LAN address on the loopback port doesn't answer.
-- [ ] **The reverse-proxy entry** (Nick's go): the `books` name over HTTPS to the loopback port.
-- [ ] **Loose folders:** ask Nick folder by folder (Kindle Content and Financial first); import with calibre's
-  duplicate check.
+- [x] **The reverse-proxy entry** (Nick's go, 7 Dec ~01:22; Nick added it in DSM): `books` on HTTPS 443, to HTTP
+  `127.0.0.1` port 8086, WebSocket headers, no HSTS, as the other entries. Live 01:25. Checked: DSM's default
+  certificate is the wildcard (Nick's screenshot), and the `books` name gets it (Let's Encrypt, to 12 Feb 2027, verifies);
+  `/opds` and `/kosync` answer 401 through it, a wrong login 401; plain HTTP on the name 404. The `books` name doesn't
+  resolve yet: it comes with Spikey Setup's Mon 7 router round (asset-register `fd4a16c`).
+- [x] **Loose folders** (Nick, 7 Dec ~01:30): **none imported before the trip.** Counts (Financial only after Nick said
+  it holds finance books): To Sort 478 files / 5.9 GB (309 MOBI, 7 EPUB, 50 PDF, 84 JPG); Languages 8 / 563 MB;
+  Personal Development 16 PDF / 24 MB; Financial 7 PDF / 3.7 MB; Cook Books 425 / 261 MB (302 TXT, 121 PDF); Random
+  676 / 3.2 GB (661 PDF); Software Development 550 / 8.0 GB (348 CHM, 156 PDF, videos, disc images); Photography 7 /
+  1.6 GB; Kindle Content 1 file (a Kindle app database, no books; left as it is, rule 7). All to the close-out list.
 - [x] **Backups:** in the NAS's backups (bulk class; see the note under the container line). Nothing to tell the Helm now.
-- [ ] **Done-test:** the content server lists all 1,359 books with series and covers; the copy checks out; memory
-  headroom with the container running.
+- [ ] **Done-test:** the copy checks out (rechecked 7 Dec 01:28: 19,798 files, 3,682,024,532 bytes, `metadata.db` md5
+  unchanged); memory headroom with the container running (3.5 GB available, 01:26). **Left:** the content server's
+  own listing, which needs a login, so Nick looks once the `books` name resolves: the web page at the `books` address,
+  logged in as `reader`, should show 1,360 books (1,359 + the Quick Start Guide), 48 series, and covers.
 
 ## Notes
 - calibre's manual: "Users that are only allowed read access cannot sync their reading positions." So the reader user
