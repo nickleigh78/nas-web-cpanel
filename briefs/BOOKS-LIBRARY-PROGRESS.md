@@ -57,6 +57,9 @@ variables and on the NAS.
   unchanged); memory headroom with the container running (3.5 GB available, 01:26). **Left:** the content server's
   own listing, which needs a login, so Nick looks once the `books` name resolves: the web page at the `books` address,
   logged in as `reader`, should show 1,360 books (1,359 + the Quick Start Guide), 48 series, and covers.
+  **The `books` name resolves**, 7 Dec 09:45 (the Helm's message said the router round landed at 09:44; checked here
+  independently): the router's DNS and this Mac's resolver both give the NAS; HTTPS on the name verifies; without a
+  login `/opds` and `/kosync` answer 401 and `/` serves the empty shell. Nick's look is next.
 
 ## Notes
 - calibre's manual: "Users that are only allowed read access cannot sync their reading positions." So the reader user
