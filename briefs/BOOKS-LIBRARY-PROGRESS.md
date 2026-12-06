@@ -21,10 +21,12 @@ variables and on the NAS.
   address only, its own login. Content server: container 8081 published on loopback 8086 for the DSM reverse proxy
   only. Library mounted read-write at `/library`; the Books folder read-only at `/import`. PUID 1027 / PGID 100, as
   the media-automation stacks.
-- [ ] **The container** (Nick's go, rule 2): Portainer stack `calibre` from this repo's file. **Go given 6 Dec ~22:00**
-  ("Go, I'll do it now"; Nick adds it in Portainer: Repository, `catalog/stacks/calibre.yml`, five stack variables).
-  Not started as of 23:20 (config folder empty, ports 8181/8086 not listening); no report from Nick yet. Watch stopped;
-  resume when Nick says it's deployed or sends Portainer's error.
+- [x] **The container** (Nick's go, rule 2, 6 Dec ~22:00): Portainer stack `calibre`, **up 7 Dec 00:22**. Deployed with
+  Portainer's Web editor: this repo's file with the values filled in (Portainer 2.45's Repository method only takes
+  a saved git source, so the typed link failed). Checked: desktop HTTPS answers 401 (login required) on the LAN
+  address only; the content-server port listens on loopback only; calibre's `library_path` is `/library`.
+  Memory with it running, 00:23: 3.7 GB available (was 4.1), swap 3.9 GB of 6.8 GB.
+  Nick's desktop password is a *secure* one (his global CLAUDE.md password rule, 7 Dec), in his password manager.
 - Backups (checked 6 Dec): the library's share has weekly snapshots and a monthly Mac-pull mirror (the bulk class),
   not the nightly Orico sync. The stack's own folder (config, users, the copy) is in the `docker` share: frequent
   snapshots plus the nightly Orico sync. Covered, but thinly for a library that now changes; for the close-out list

@@ -1,5 +1,6 @@
 # Curated catalog: calibre, the books library (board #3 E8.F5; brief: spike-chilli-network
-# briefs/BOOKS-LIBRARY-BRIEF.md). Runs as the Portainer stack `calibre`, deployed from this file.
+# briefs/BOOKS-LIBRARY-BRIEF.md). Runs as the Portainer stack `calibre`: this file, pasted into the web editor with the
+# values filled in (Portainer 2.45 takes a repository only as a saved git source).
 #
 # One container (linuxserver/calibre, Selkies base) does two jobs:
 #   - The calibre desktop in a browser, for adding and editing books: HTTPS on GUI_PORT, bound to the
