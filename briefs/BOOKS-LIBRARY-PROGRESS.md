@@ -31,8 +31,17 @@ variables and on the NAS.
   not the nightly Orico sync. The stack's own folder (config, users, the copy) is in the `docker` share: frequent
   snapshots plus the nightly Orico sync. Covered, but thinly for a library that now changes; for the close-out list
   (the move to a share of its own after the trip).
-- [ ] **The content server** set up in the desktop: port 8081, basic auth, two users (a reader that can sync, and an
-  admin), run automatically.
+- [x] **The content server**, 7 Dec 00:46-01:21 (Nick, in the calibre desktop). The welcome wizard ran (device: Apple
+  iPad; the server left off there), then calibre 9.20 opened the library and updated its database (00:46): 1,359 books
+  plus calibre's own Quick Start Guide, which the wizard adds (1,360; Nick's to keep or remove). Authors 477, series 48.
+  Sharing over the net: port 8081, login required, auth mode basic, run automatically, users `reader` and `admin`
+  (both may make changes; neither may change its password from the web). Passwords: *secure* kind, set by pasting
+  through the desktop's clipboard panel (Cmd+V into the desktop doesn't reach it), never through this session.
+  **Fix needed:** calibre's default `listen_on` (all IPv6 + IPv4) left nothing reachable at the container's address
+  (connection reset through the loopback port); `listen_on 0.0.0.0` fixed it (server at the container's bridge
+  address, port 8081). Checked from the NAS, 01:21: `/opds`, `/ajax/*`, covers, `/interface-data`, `/mobile`,
+  `/browse` answer 401 with `WWW-Authenticate: Basic`; `/kosync/*` answers 401; a wrong login gets 401; `/` serves
+  only the empty web-app shell (no library data). The LAN address on the loopback port doesn't answer.
 - [ ] **The reverse-proxy entry** (Nick's go): the `books` name over HTTPS to the loopback port.
 - [ ] **Loose folders:** ask Nick folder by folder (Kindle Content and Financial first); import with calibre's
   duplicate check.
