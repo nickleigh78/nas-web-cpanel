@@ -1,0 +1,46 @@
+# Curated catalog: calibre, the books library (board #3 E8.F5; brief: spike-chilli-network
+# briefs/BOOKS-LIBRARY-BRIEF.md). Runs as the Portainer stack `calibre`, deployed from this file.
+#
+# One container (linuxserver/calibre, Selkies base) does two jobs:
+#   - The calibre desktop in a browser, for adding and editing books: HTTPS on GUI_PORT, bound to the
+#     NAS's LAN address only (reachable at home and over WireGuard), behind its own login. Its terminal
+#     has passwordless sudo, so it is never put on an FQDN or published anywhere else.
+#   - calibre's content server, started from that desktop (Preferences -> Sharing over the net, port
+#     8081, basic auth, run automatically): OPDS at /opds, the web reader, and KOReader progress sync
+#     at /kosync (calibre 9.18 and later). Published on the NAS's loopback only, so the one way in is
+#     the DSM reverse proxy over HTTPS.
+#
+# One writer: only this container writes metadata.db. Never open the library from desktop calibre
+# over SMB. The Books folder is mounted read-only at /import, so importing loose folders copies books
+# in and can't change or delete the originals.
+#
+# Host paths, the LAN address and the desktop login are stack environment variables set in
+# Portainer, never in this public repo.
+services:
+  calibre:
+    image: lscr.io/linuxserver/calibre:${CALIBRE_IMAGE_TAG:-v9.20.0-ls437}   # calibre 9.20.0
+    container_name: calibre
+    restart: unless-stopped
+    environment:
+      - PUID=${PUID:-1027}
+      - PGID=${PGID:-100}
+      - TZ=${TZ:-Australia/Brisbane}
+      - CUSTOM_USER=${GUI_USER:?set the desktop login name}
+      - PASSWORD=${GUI_PASSWORD:?set the desktop password}
+      - CLI_ARGS=--with-library /library
+    volumes:
+      - type: bind
+        source: ${CALIBRE_CONFIG:?set the config folder}
+        target: /config
+      - type: bind
+        source: ${BOOKS_DIR:?set the Books folder}/Calibre Library
+        target: /library
+      - type: bind
+        source: ${BOOKS_DIR:?set the Books folder}
+        target: /import
+        read_only: true
+    ports:
+      - "${LAN_IP:?set the NAS LAN address}:${GUI_PORT:-8181}:8181"   # desktop, HTTPS (self-signed): LAN/VPN only
+      - "127.0.0.1:${SERVER_PORT:-8086}:8081"                         # content server: DSM reverse proxy only
+    shm_size: "1gb"
+    mem_limit: 2g

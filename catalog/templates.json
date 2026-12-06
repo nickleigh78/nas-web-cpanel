@@ -585,6 +585,58 @@
           "default": "change-me"
         }
       ]
+    },
+    {
+      "type": 3,
+      "title": "calibre (books library)",
+      "name": "calibre",
+      "description": "The books library: the calibre desktop in a browser (HTTPS, LAN/VPN only, its own login) and calibre's content server for the devices (OPDS /opds, web reader, KOReader sync /kosync), published on loopback for the DSM reverse proxy only. Runs as the Portainer stack calibre, from this file (E8.F5). Copy the library before first start; only this container writes metadata.db.",
+      "categories": [
+        "Spike-Chilli",
+        "Media"
+      ],
+      "platform": "linux",
+      "repository": {
+        "url": "https://github.com/nickleigh78/nas-web-cpanel",
+        "stackfile": "catalog/stacks/calibre.yml"
+      },
+      "env": [
+        {
+          "name": "LAN_IP",
+          "label": "NAS LAN address (required: LAN-bind)",
+          "default": ""
+        },
+        {
+          "name": "BOOKS_DIR",
+          "label": "Books folder (holds 'Calibre Library')",
+          "default": ""
+        },
+        {
+          "name": "CALIBRE_CONFIG",
+          "label": "Config folder",
+          "default": ""
+        },
+        {
+          "name": "GUI_USER",
+          "label": "Desktop login name",
+          "default": ""
+        },
+        {
+          "name": "GUI_PASSWORD",
+          "label": "Desktop password",
+          "default": "change-me"
+        },
+        {
+          "name": "GUI_PORT",
+          "label": "Desktop HTTPS port",
+          "default": "8181"
+        },
+        {
+          "name": "SERVER_PORT",
+          "label": "Content server port (loopback)",
+          "default": "8086"
+        }
+      ]
     }
   ]
 }

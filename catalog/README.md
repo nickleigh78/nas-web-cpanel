@@ -11,6 +11,10 @@ then Portainer's **App Templates** page becomes a one-click installer.
   Dockge, IT-Tools, Homepage.
 - Category **"Spike-Chilli"** tags the items most relevant to this setup (WordPress,
   reverse proxy for `*.spikechilli.local`, dashboard).
+- **calibre (books library)** — `stacks/calibre.yml`, the live books library (board #3 E8.F5). The calibre
+  desktop in a browser (LAN/VPN only, its own login) plus calibre's content server for the devices
+  (OPDS, web reader, KOReader sync), published on loopback for the DSM reverse proxy only. Host paths, the
+  LAN address and the login are Portainer stack variables. Ledger: `../briefs/BOOKS-LIBRARY-PROGRESS.md`.
 
 ## Roadmap (see ../PLAN.md E3/E5)
 - Add the 4 mirror stacks (wp-main, wp-gbr, invoiceninja, spiritof) + Piwigo as
