@@ -74,3 +74,7 @@ variables and on the NAS.
 ## Paused 7 Dec ~01:40 (Nick asleep)
 Resume: check `books.spikechilli.nickleigh.info` resolves (Spikey Setup's Mon 7 router round), then Nick's look at the
 library as `reader` (goal 1's done-test), then goal 2.
+- ~02:00: the Helm's message (SESSION-HANDOFFS "2026-12-07 ~02:00 — Helm → BGK Release, DMW Port Douglas, Books
+  Library", spike-chilli-network `bbec92f`) asks for goal 3's how-to draft and a Readest setup card overnight. Per
+  Nick's cross-session rule, **held for Nick's go** (not started). Its news: the `books` name now rides Spikey
+  Setup's re-planned router round (sitting B2; stage 2 before Tue 8's seed sticks); if it slips, brief rule 5.
