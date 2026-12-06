@@ -62,3 +62,15 @@ variables and on the NAS.
 - calibre's manual: "Users that are only allowed read access cannot sync their reading positions." So the reader user
   needs write access for KOReader sync. Its password stays separate from the admin's so a lost device's login can be
   changed alone. Test in goal 2; `koreader-sync-server` is the brief's fallback.
+
+## Close-out list (rule 4; Nick decides each at the end)
+- **The other books** (Nick, 7 Dec: "review and consolidate the other books but they are not vital before the trip"):
+  the nine loose folders beside the library (counts under Goal 1), after the trip.
+- The library's backup class: bulk (weekly snapshots + monthly mirror) for a library that now changes; ties in with
+  moving the library to a share of its own after the trip (the brief's list).
+- calibre's duplicates and the MOBIs (the brief's list); the Quick Start Guide the wizard added.
+- LazyLibrarian (Nick, 11 Nov, on the E8.F5 card): set up with the calibre library; a media-automation change.
+
+## Paused 7 Dec ~01:40 (Nick asleep)
+Resume: check `books.spikechilli.nickleigh.info` resolves (Spikey Setup's Mon 7 router round), then Nick's look at the
+library as `reader` (goal 1's done-test), then goal 2.
