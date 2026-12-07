@@ -198,3 +198,12 @@ library as `reader` (goal 1's done-test), then goal 2.
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
 airplane mode, back online, the iPhone moves to the iPad's place). Then the away test (cellular + VPN, no Wi-Fi).
+
+## Paused 8 Dec ~02:15 (Nick: the rest at the office, with the heartbeat test)
+Setup card + how-to rewritten for Readest's cloud (spike-chilli-network c15e84b): step 5 (sign-in, iPad/iPhone/spikey
+only), the upload icon, sync now, the free plan's limits, organising, the office tests.
+**Resume (at the office, Nick):** spikey steps 1–5, sign in and download the 3 shelf books there; chilli steps 1–4, no
+sign-in; the no-VPN test (a shelf book downloads from Readest's cloud with no VPN, and its place carries to the iPad).
+Then: decide on turning off reading sync through the NAS (recommended once the no-VPN test passes), the trip's books on
+the shelf and downloaded on the iPad, iPhone and spikey (goal 3's done-test), the how-to marked final. Apple Books
+fallback only if Readest's test hasn't passed by Mon 14.
