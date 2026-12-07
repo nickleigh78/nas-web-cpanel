@@ -181,6 +181,11 @@ library as `reader` (goal 1's done-test), then goal 2.
   Nothing on the NAS changes. KOReader sync through the NAS stays set up as the fallback until the test decides.
   Next: Nick signs in on the iPad, then the iPhone; test that a book added on the iPad shows on the iPhone's shelf and
   downloads there on mobile data with no VPN.
+- **Readest's free cloud, first check passed** (Nick, 8 Dec ~01:20): signed in on the iPad and the iPhone; a third book
+  downloaded on the iPad from Home library uploaded to Readest's cloud, and after a manual sync on the iPhone (Main Menu
+  → tap "Logged in as …") it showed on the iPhone's shelf. Sync isn't instant: the iPad's upload had to finish, then
+  the iPhone needed a sync. The two books downloaded **before** sign-in were not uploaded (the docs don't say whether
+  they would be). Next: get those two uploaded, then the no-VPN test on mobile data.
 
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
