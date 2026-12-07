@@ -92,3 +92,17 @@ library as `reader` (goal 1's done-test), then goal 2.
   until goal 2 passes) and `docs/books-library-readest-setup.md` (goal 2's card): df392a2.
   Readest labels from readest.com/docs: Settings → Integrations → Reading Sync → KOReader (Server URL, Username,
   Password, Checksum Method "File Content", Connect); + → Online Library ("OPDS Catalogs" in the App Store build).
+
+## Paused 7 Dec ~10:30 (Nick, till tonight)
+- **Chrome and the logins** (Nick, ~10:05): Chrome doesn't fill or offer to save this page's login, so the long
+  passwords are hard to use in a browser. Nick: keep a secure password where the apps need it away from home,
+  otherwise make it memorable. Proposed: `reader` stays secure (Readest saves it once per device, at home and on the
+  VPN); `admin` becomes the browser login with a password-manager passphrase (4 words, hyphens: still the *strong*
+  kind), changed by Nick in the calibre desktop. **Not done yet** (`server-users.sqlite` unchanged since 00:53, checked
+  10:26). Once it is: the how-to's table says the browser uses `admin`. Open question to Nick: add "a login only typed by
+  hand gets a password-manager passphrase" to the global password rule.
+- **"The username or password was empty" (400)** on the web page (Nick, ~10:20): Chrome sent a blank username or
+  password. Reproduced here with a blank password (same text, 400); a wrong one gets 401. calibre answers a blank login
+  with 400, not 401, so Chrome never asks again: quit Chrome fully (or use Incognito) and fill both boxes. Worth a line
+  in the how-to.
+- Resume: the `admin` change (if Nick wants it), then goal 2 with the Readest setup card on the first device.
