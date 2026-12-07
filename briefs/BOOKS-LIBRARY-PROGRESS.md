@@ -83,10 +83,13 @@ variables and on the NAS.
   a memorable address without reaching anywhere new. Needs: a `dns_aliases` row + router round (the register's owner
   and the router session), a DSM reverse-proxy entry (Nick's go; WebSocket headers; to the desktop's HTTPS port, or a
   loopback HTTP port added to the stack), the stack file's comment changed, and Hub tiles (control-hub's owner).
-- **Google Play Books and Apple Books into calibre** (Nick, 7 Dec ~15:00, "with their progress info"): DRM-free books
-  only (brief: no DRM removal). Reading positions don't carry across: neither app exports them in any form calibre or
-  Readest reads, and Readest's sync keys on the file itself. Highlights and notes can be exported from both. Fits
-  with "the other books", after the trip.
+- **Google Play Books, Kindle and Apple Books into calibre** (Nick, 7 Dec ~15:00 and ~15:30), after the trip. Nick: the
+  books there "are all drm free books as they came from the calibre library via dropbox years ago but i might have
+  added PDFs and other items that need consolidating into our new centralised library." So: first **a list of the
+  books in each** (Play Books' uploads, Kindle's personal documents, Apple Books), compared with calibre; then the ones
+  calibre lacks (PDFs and the like) imported. Reading positions don't carry across (neither app exports them in a form
+  calibre or Readest reads, and Readest's sync keys on the file); highlights and notes can be exported. Fits with
+  "the other books"
 
 ## Paused 7 Dec ~01:40 (Nick asleep)
 Resume: check `books.spikechilli.nickleigh.info` resolves (Spikey Setup's Mon 7 router round), then Nick's look at the
@@ -132,3 +135,7 @@ library as `reader` (goal 1's done-test), then goal 2.
   **Quick check passed** (~15:15): the catalog is reached from **+ → OPDS Catalogs → Home library** (the main screen
   shows only downloaded books); a book downloaded, shows on the main screen, opens and reads. Setup card and how-to
   corrected to match (spike-chilli-network a7d6e47). Next: the iPhone (steps 1–4, the same book), then the tests.
+
+## Paused 7 Dec ~15:30 (Nick, till tonight)
+Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
+airplane mode, back online, the iPhone moves to the iPad's place). Then the away test (cellular + VPN, no Wi-Fi).
