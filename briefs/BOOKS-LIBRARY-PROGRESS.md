@@ -106,3 +106,8 @@ library as `reader` (goal 1's done-test), then goal 2.
   with 400, not 401, so Chrome never asks again: quit Chrome fully (or use Incognito) and fill both boxes. Worth a line
   in the how-to.
 - Resume: the `admin` change (if Nick wants it), then goal 2 with the Readest setup card on the first device.
+- **Passwords changed** (Nick, 7 Dec 14:45): `reader` and `admin` now have memorable passwords (password-manager
+  passphrases, the strong kind; Nick's new rule line, global CLAUDE.md), set in the calibre desktop; the desktop's own
+  login (`nick`) keeps its secure one. All password-manager entries updated (Nick). Checked: `server-users.sqlite`
+  written 14:45:56; `/opds` and `/kosync` still answer 401 without a login. How-to (draft) now says where each password
+  is changed and what the blank-login message means (spike-chilli-network, see git log). Next: goal 2.
