@@ -186,6 +186,14 @@ library as `reader` (goal 1's done-test), then goal 2.
   → tap "Logged in as …") it showed on the iPhone's shelf. Sync isn't instant: the iPad's upload had to finish, then
   the iPhone needed a sync. The two books downloaded **before** sign-in were not uploaded (the docs don't say whether
   they would be). Next: get those two uploaded, then the no-VPN test on mobile data.
+- **Upload of books from before sign-in** (Nick, ~01:30): the cloud-with-up-arrow icon at a cover's bottom right
+  queues that book's upload. The no-VPN test of Readest's cloud: Nick, later this week.
+- **Research for Nick** (8 Dec ~01:40): Apple Books can't point at the calibre folder (one-way import only); sorting and
+  organising in calibre and Readest. Findings + sources: spike-chilli-network `docs/books-library-research-2026-12-06.md`
+  addendum (020f323).
+- **The travelling laptop is spikey** (Nick, 8 Dec ~02:00): spikey takes the free plan's third device. chilli gets
+  Readest with Home library and KOReader sync only, and doesn't sign in to Readest's account (a fourth sign-in is
+  refused: "Device limit reached").
 
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
