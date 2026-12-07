@@ -136,6 +136,14 @@ library as `reader` (goal 1's done-test), then goal 2.
   shows only downloaded books); a book downloaded, shows on the main screen, opens and reads. Setup card and how-to
   corrected to match (spike-chilli-network a7d6e47). Next: the iPhone (steps 1–4, the same book), then the tests.
 
+- **iPhone, 7 Dec evening (Nick; this session replaced the earlier one at ~18:00):** steps 1–4 done. Reading sync
+  shows no "connected" text on the iPhone, only a **Disconnect** button at the bottom: that's the connected state.
+  The same book downloaded and opened; Readest showed a **sync conflict** listing the progress for this device and the
+  iPad. Nick took the iPad's, and the iPhone landed **on the same page as the iPad**. So the position reaches the NAS
+  from the iPad and comes back to the iPhone through calibre's `/kosync` with `reader`; the fallback sync server isn't
+  needed so far. Server side: `server-users.sqlite` last written 15:06 (the iPad's session). For the card and how-to:
+  a second device asks which progress to keep (pick the other device's) and shows no "connected" text.
+
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
 airplane mode, back online, the iPhone moves to the iPad's place). Then the away test (cellular + VPN, no Wi-Fi).
