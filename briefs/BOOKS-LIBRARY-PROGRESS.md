@@ -129,4 +129,6 @@ library as `reader` (goal 1's done-test), then goal 2.
   the whole library). Reading sync: KOReader with Server URL `https://<books name>/kosync`, Checksum Method File Content:
   **"connected as reader"**, so calibre's `/kosync` takes Readest's login with the `/kosync` path. Nick also turned on
   Readest's "nearby bookdrop" (not in Readest's docs as far as a search found; not part of the setup).
-  Next on the iPad: the quick check (search, download, open), then the iPhone, then the tests.
+  **Quick check passed** (~15:15): the catalog is reached from **+ → OPDS Catalogs → Home library** (the main screen
+  shows only downloaded books); a book downloaded, shows on the main screen, opens and reads. Setup card and how-to
+  corrected to match (spike-chilli-network a7d6e47). Next: the iPhone (steps 1–4, the same book), then the tests.
