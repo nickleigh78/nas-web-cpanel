@@ -53,13 +53,17 @@ variables and on the NAS.
   676 / 3.2 GB (661 PDF); Software Development 550 / 8.0 GB (348 CHM, 156 PDF, videos, disc images); Photography 7 /
   1.6 GB; Kindle Content 1 file (a Kindle app database, no books; left as it is, rule 7). All to the close-out list.
 - [x] **Backups:** in the NAS's backups (bulk class; see the note under the container line). Nothing to tell the Helm now.
-- [ ] **Done-test:** the copy checks out (rechecked 7 Dec 01:28: 19,798 files, 3,682,024,532 bytes, `metadata.db` md5
+- [x] **Done-test:** the copy checks out (rechecked 7 Dec 01:28: 19,798 files, 3,682,024,532 bytes, `metadata.db` md5
   unchanged); memory headroom with the container running (3.5 GB available, 01:26). **Left:** the content server's
   own listing, which needs a login, so Nick looks once the `books` name resolves: the web page at the `books` address,
   logged in as `reader`, should show 1,360 books (1,359 + the Quick Start Guide), 48 series, and covers.
   **The `books` name resolves**, 7 Dec 09:45 (the Helm's message said the router round landed at 09:44; checked here
   independently): the router's DNS and this Mac's resolver both give the NAS; HTTPS on the name verifies; without a
   login `/opds` and `/kosync` answer 401 and `/` serves the empty shell. Nick's look is next.
+  **Nick's look, 7 Dec ~09:55 (his screenshot): passed.** Logged in as `reader` at the `books` address, the library
+  shows "1–50 of 1360" with covers on the grid (Quick Start Guide first by date) and the Authors, Series, Formats,
+  Publisher, Rating, Tags and Published browse lists. The series count, 48, is from the live database after calibre
+  opened it (00:46). **Goal 1 done.**
 
 ## Notes
 - calibre's manual: "Users that are only allowed read access cannot sync their reading positions." So the reader user
