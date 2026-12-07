@@ -121,3 +121,12 @@ library as `reader` (goal 1's done-test), then goal 2.
   login (`nick`) keeps its secure one. All password-manager entries updated (Nick). Checked: `server-users.sqlite`
   written 14:45:56; `/opds` and `/kosync` still answer 401 without a login. How-to (draft) now says where each password
   is changed and what the blank-login message means (spike-chilli-network, see git log). Next: goal 2.
+
+## Goal 2: Readest on the devices
+- **iPad, 7 Dec ~15:00 (Nick):** Readest installed. Library: **+ → OPDS Catalogs** (the iPad build's name; the menu
+  also has From Local File, From Directory, From Pasted Text, From Web Browser, From Web Novel, From Feed URL), "Home
+  library" added with `reader`; its auto-download option left **off** (what it fetches isn't documented; it could pull
+  the whole library). Reading sync: KOReader with Server URL `https://<books name>/kosync`, Checksum Method File Content:
+  **"connected as reader"**, so calibre's `/kosync` takes Readest's login with the `/kosync` path. Nick also turned on
+  Readest's "nearby bookdrop" (not in Readest's docs as far as a search found; not part of the setup).
+  Next on the iPad: the quick check (search, download, open), then the iPhone, then the tests.
