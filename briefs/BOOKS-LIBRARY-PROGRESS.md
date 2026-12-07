@@ -90,6 +90,12 @@ variables and on the NAS.
   calibre lacks (PDFs and the like) imported. Reading positions don't carry across (neither app exports them in a form
   calibre or Readest reads, and Readest's sync keys on the file); highlights and notes can be exported. Fits with
   "the other books"
+- **Audiobooks** (Nick, 8 Dec: "is this the solution for the audio books library in the future as well?"): Readest
+  doesn't play them. The usual self-hosted pick is Audiobookshelf (server + app, place synced across devices; VPN away,
+  another thing to run). A separate decision after the trip.
+- **Apple Books with iCloud as the shelf** (Nick, 8 Dec, asked whether adding books can be scripted): bulk import
+  works without per-book steps (calibre "Save to disk" as EPUB to a folder, then add the folder to Books on a Mac with
+  Books' iCloud sync on); no automatic calibre-to-Books sync exists. If Readest's free cloud falls short after the trip.
 
 ## Paused 7 Dec ~01:40 (Nick asleep)
 Resume: check `books.spikechilli.nickleigh.info` resolves (Spikey Setup's Mon 7 router round), then Nick's look at the
@@ -165,6 +171,16 @@ library as `reader` (goal 1's done-test), then goal 2.
   bug: WebDAV sync failing silently (#6044). Not in the 6 Dec research. Offered to Nick: Readest + a WebDAV folder on the
   NAS on the `books` name's own port (no router change, rule 5), DSM change with Nick's go; alternatives Apple Books +
   iCloud, Readest Cloud. Awaiting Nick's choice.
+- **WebDAV declined** (Nick, 8 Dec ~00:50: "thats not the solution i'm looking for"): it needs the VPN away, a payment,
+  and more to run. Nick also asked whether the answer covers audiobooks later (Readest doesn't play audiobooks).
+  Measured on the library copy: 1,354 EPUBs, 1,452 MB, average 1.07 MB, median 0.41 MB.
+- **Decision (Nick, 8 Dec ~01:00): "readest's free cloud will do for this trip."** A free Readest account syncs the
+  shelf, place, highlights and notes over any connection, no VPN; 500 MB of book files (about 450 average EPUBs);
+  3 devices (iPad, iPhone, one laptop). Books on the shelf are copied to Readest's servers (Nick's call, the research
+  doc's open question). calibre stays the master; books join the shelf from Home library at home or on the VPN.
+  Nothing on the NAS changes. KOReader sync through the NAS stays set up as the fallback until the test decides.
+  Next: Nick signs in on the iPad, then the iPhone; test that a book added on the iPad shows on the iPhone's shelf and
+  downloads there on mobile data with no VPN.
 
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
