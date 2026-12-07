@@ -154,6 +154,17 @@ library as `reader` (goal 1's done-test), then goal 2.
   `koreader-sync-server` fallback isn't needed. Left from goal 2: Readest on the MacBook (Nick's call when).
   Setup card + how-to updated with the sync-conflict prompt, the Disconnect button and the hotspot note
   (spike-chilli-network, see git log).
+- **Laptops** (Nick, 8 Dec ~00:30): set up Readest on chilli and spikey too (steps given; Nick does them alongside other work).
+- **Shelf sync wanted** (Nick, 8 Dec ~00:40): "i would like shelf sync, that was the joy of using kindle, ibooks and play
+  books. is readest really the best solution?" Today each device only shows the books downloaded to it. Found (Readest
+  docs/sync, pricing, issue 5033, fetched 8 Dec): **Readest's WebDAV sync** to any WebDAV server carries each book's
+  entry (title, cover, position, highlights, notes) to every device, plus the book files when "Upload Book Files" is on.
+  A book added on one device shows on the others as cloud-only with a download badge, and downloads when tapped
+  (nothing downloads the whole library). Needs the one-time **Full Customization** unlock ($19.99 USD; also lifts the
+  free plan's 3-device limit) or Plus ($4.99/month); paywalled since 0.11.18 (Jul 2026, kept by the maintainer). Open
+  bug: WebDAV sync failing silently (#6044). Not in the 6 Dec research. Offered to Nick: Readest + a WebDAV folder on the
+  NAS on the `books` name's own port (no router change, rule 5), DSM change with Nick's go; alternatives Apple Books +
+  iCloud, Readest Cloud. Awaiting Nick's choice.
 
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
