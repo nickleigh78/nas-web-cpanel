@@ -143,6 +143,9 @@ library as `reader` (goal 1's done-test), then goal 2.
   from the iPad and comes back to the iPhone through calibre's `/kosync` with `reader`; the fallback sync server isn't
   needed so far. Server side: `server-users.sqlite` last written 15:06 (the iPad's session). For the card and how-to:
   a second device asks which progress to keep (pick the other device's) and shows no "connected" text.
+- **Home tests passed, 7 Dec evening (Nick):** the iPad, in airplane mode, read on a few pages; back on Wi-Fi it sent its
+  place, and the iPhone landed **at the same place as the iPad**. Browse, search and download were done on both during
+  setup. Next: the away test (cellular + VPN, no Wi-Fi), which is goal 2's done-test.
 
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
