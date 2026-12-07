@@ -146,6 +146,14 @@ library as `reader` (goal 1's done-test), then goal 2.
 - **Home tests passed, 7 Dec evening (Nick):** the iPad, in airplane mode, read on a few pages; back on Wi-Fi it sent its
   place, and the iPhone landed **at the same place as the iPad**. Browse, search and download were done on both during
   setup. Next: the away test (cellular + VPN, no Wi-Fi), which is goal 2's done-test.
+- **Away test passed, 7–8 Dec around midnight (Nick): goal 2's done-test.** Off home Wi-Fi, on mobile data with the
+  WireGuard VPN on both devices, Nick downloaded a second book on the iPad, read it, read on in airplane mode, came back
+  online, and the iPhone opened it **at the same place as the iPad**. Nick's correction to the steps: the iPhone's
+  Wi-Fi can't be off while the iPad joins its Personal Hotspot (the hotspot shares mobile data, so the route was still
+  mobile data + VPN). **Goal 2's done-test passed** for the iPad and the iPhone; calibre's `/kosync` does the job, so the
+  `koreader-sync-server` fallback isn't needed. Left from goal 2: Readest on the MacBook (Nick's call when).
+  Setup card + how-to updated with the sync-conflict prompt, the Disconnect button and the hotspot note
+  (spike-chilli-network, see git log).
 
 ## Paused 7 Dec ~15:30 (Nick, till tonight)
 Resume: the iPhone, steps 1–4 of the setup card with the same book as the iPad, then the home tests (iPad reads,
