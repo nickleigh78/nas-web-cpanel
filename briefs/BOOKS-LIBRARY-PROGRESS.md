@@ -77,6 +77,16 @@ variables and on the NAS.
   moving the library to a share of its own after the trip (the brief's list).
 - calibre's duplicates and the MOBIs (the brief's list); the Quick Start Guide the wizard added.
 - LazyLibrarian (Nick, 11 Nov, on the E8.F5 card): set up with the calibre library; a media-automation change.
+- **A name for the calibre desktop + Hub links** (Nick, 7 Dec ~15:00: "should we set up a calibre.spikechilli... entry to
+  get to the Calibre Desktop and add it (and the books) items to the Hub?"). Recommended after the trip: the names are
+  internal only (books and calibre don't resolve on public DNS, checked 7 Dec), so a name gains a real certificate and
+  a memorable address without reaching anywhere new. Needs: a `dns_aliases` row + router round (the register's owner
+  and the router session), a DSM reverse-proxy entry (Nick's go; WebSocket headers; to the desktop's HTTPS port, or a
+  loopback HTTP port added to the stack), the stack file's comment changed, and Hub tiles (control-hub's owner).
+- **Google Play Books and Apple Books into calibre** (Nick, 7 Dec ~15:00, "with their progress info"): DRM-free books
+  only (brief: no DRM removal). Reading positions don't carry across: neither app exports them in any form calibre or
+  Readest reads, and Readest's sync keys on the file itself. Highlights and notes can be exported from both. Fits
+  with "the other books", after the trip.
 
 ## Paused 7 Dec ~01:40 (Nick asleep)
 Resume: check `books.spikechilli.nickleigh.info` resolves (Spikey Setup's Mon 7 router round), then Nick's look at the
