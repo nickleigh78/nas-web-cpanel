@@ -207,3 +207,9 @@ sign-in; the no-VPN test (a shelf book downloads from Readest's cloud with no VP
 Then: decide on turning off reading sync through the NAS (recommended once the no-VPN test passes), the trip's books on
 the shelf and downloaded on the iPad, iPhone and spikey (goal 3's done-test), the how-to marked final. Apple Books
 fallback only if Readest's test hasn't passed by Mon 14.
+- **spikey at the office** (Nick, 8 Dec; iPhone hotspot + WireGuard): Readest installed, signed in to the same Readest
+  account; the **3 shelf books arrived from the cloud** and downloaded (one by the cloud icon on its cover, two from the
+  cloud **file transfers** menu). The **Home library catalog did not come over** with the account: on the Mac, **+**
+  shows only **Online Library**, with no catalog (Readest's docs say catalog URLs sync; maybe the iPad's catalog, added
+  before sign-in, never uploaded). Added by hand instead. Reading sync through the NAS left off on spikey, so the
+  no-VPN test proves Readest's cloud alone.
