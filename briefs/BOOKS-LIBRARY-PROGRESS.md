@@ -93,6 +93,8 @@ variables and on the NAS.
 - **Audiobooks** (Nick, 8 Dec: "is this the solution for the audio books library in the future as well?"): Readest
   doesn't play them. The usual self-hosted pick is Audiobookshelf (server + app, place synced across devices; VPN away,
   another thing to run). A separate decision after the trip.
+- **chilli** (Nick, 8 Dec): Readest steps 1, 2 and 4 after the trip, without signing in (the free plan's 3 devices are
+  the iPad, iPhone and spikey).
 - **Apple Books with iCloud as the shelf** (Nick, 8 Dec, asked whether adding books can be scripted): bulk import
   works without per-book steps (calibre "Save to disk" as EPUB to a folder, then add the folder to Books on a Mac with
   Books' iCloud sync on); no automatic calibre-to-Books sync exists. If Readest's free cloud falls short after the trip.
@@ -225,3 +227,5 @@ fallback only if Readest's test hasn't passed by Mon 14.
   does, and shows the last sync time ("16 hours ago" at first: the iPad wasn't on the hotspot). Once online it pulled
   the 4th book and its progress matched spikey's. Left: Disconnect on the iPhone. Card + how-to updated
   (spike-chilli-network, see git log).
+- **chilli deferred** (Nick, 8 Dec: "i'll leave chilli setup till i return"): steps 1, 2 and 4 after the trip, no
+  sign-in. To the close-out list. Home library can't be reached with WireGuard off (Nick, office, as expected).
