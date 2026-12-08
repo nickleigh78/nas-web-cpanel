@@ -220,3 +220,8 @@ fallback only if Readest's test hasn't passed by Mon 14.
   books and synced; the **iPhone downloaded the new book** (added on spikey) from Readest's cloud and **took the place
   read on spikey with no VPN**. spikey has no reading sync through the NAS, so the place came through Readest's cloud
   alone. Readest's cloud carries the shelf and the place on any connection.
+- **iPad, no VPN** (Nick, office, hotspot, WireGuard off): reading sync through the NAS **disconnected** on the iPad (Nick's
+  ok to the recommendation). The Main Menu's "Logged in as …" line doesn't sync on the iPad; **pulling down on the shelf**
+  does, and shows the last sync time ("16 hours ago" at first: the iPad wasn't on the hotspot). Once online it pulled
+  the 4th book and its progress matched spikey's. Left: Disconnect on the iPhone. Card + how-to updated
+  (spike-chilli-network, see git log).
