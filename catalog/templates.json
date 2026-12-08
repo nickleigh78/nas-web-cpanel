@@ -590,7 +590,7 @@
       "type": 3,
       "title": "calibre (books library)",
       "name": "calibre",
-      "description": "The books library: the calibre desktop in a browser (HTTPS, LAN/VPN only, its own login) and calibre's content server for the devices (OPDS /opds, web reader, KOReader sync /kosync), published on loopback for the DSM reverse proxy only. Runs as the Portainer stack calibre, this file with its values filled in (E8.F5). Copy the library before first start; only this container writes metadata.db.",
+      "description": "The books library: the calibre desktop in a browser (HTTPS, LAN/VPN only, its own login) and calibre's content server for the devices (OPDS /opds, web reader, KOReader sync /kosync), published on loopback for the DSM reverse proxy only. Runs as the Portainer stack calibre, this file with its values filled in (E8.F5). Copy the library before first start; only this container writes metadata.db. Devices read it with Readest (OPDS); their shelf and place sync through Readest's own cloud, with /kosync kept as a backup. How-to: spike-chilli-network docs/books-library-howto.md.",
       "categories": [
         "Spike-Chilli",
         "Media"

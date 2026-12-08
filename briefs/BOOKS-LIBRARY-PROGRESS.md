@@ -239,3 +239,19 @@ fallback only if Readest's test hasn't passed by Mon 14.
   if there are any further issues when adding items." Checked on the way: books open offline (airplane mode, iPad, 7 Dec)
   and arrive by Readest's cloud on all three devices with no VPN (8 Dec). Not separately reported: each trip book opened
   in airplane mode on each device. The Apple Books fallback isn't needed. **Goal 3 done.**
+
+## Close-out (Nick's rulings, 8 Dec 2026: "approved")
+1. **New session after the trip: books consolidation**, one brief: the nine loose folders, calibre's duplicates, the
+   MOBIs, the Quick Start Guide, and Play Books / Kindle / Apple Books listed against calibre with the missing ones
+   imported.
+2. **Helm's list:** the library's backups (bulk class) and its own share, after the trip (ds1522-backup).
+3. **Helm's list:** audiobooks (Audiobookshelf the usual pick), a decision after the trip.
+4. **Helm's list:** LazyLibrarian with the calibre library (media-automation).
+5. **Helm's list:** a name for the calibre desktop + Hub tiles (needs a router round, after the trip).
+6. **Helm's list:** `reader` back to read-only after the trip (no longer needs write access with KOReader sync off).
+7. **Helm's list:** chilli's Readest (steps 1, 2 and 4, no sign-in).
+8. **Dropped:** Apple Books as the shelf (researched; can't point at calibre). Readest's free plan limits (the how-to
+   covers them; Plus if outgrown).
+Closed: board #3 `E8.F5` Done (spike-chilli-network 0455a52, live card #163); scoping note marked BUILT; catalog entry,
+CONTEXT and NEXT updated. Register: no device facts changed this session (the `books` alias row came with Spikey Setup's
+router round, asset-register fd4a16c).

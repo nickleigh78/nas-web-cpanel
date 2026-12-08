@@ -1,11 +1,11 @@
 # NEXT — nas-web-cpanel
-**State (8 Dec 2026 ~01:40):** Books library **goal 1 passed** (7 Dec). **Goal 2's done-test passed** for the iPad and
-iPhone (7–8 Dec: at home, offline, and on mobile data + VPN, position synced through calibre's `/kosync`). Then Nick
-asked for **shelf sync** (every book on every device, no VPN): **Readest's free cloud** chosen for the trip (8 Dec);
-a book added on the iPad showed on the iPhone's shelf. Ledger: `briefs/BOOKS-LIBRARY-PROGRESS.md` (brief:
-spike-chilli-network `briefs/BOOKS-LIBRARY-BRIEF.md`). How-to + Readest setup card: spike-chilli-network `docs/`.
-**Next:** (1) Nick, later this week: the no-VPN test of Readest's cloud (iPhone on mobile data, VPN off, downloads from
-the cloud; place carries to the iPad). (2) spikey (the travelling laptop) on Readest's cloud; chilli on Home library only (free plan: 3 devices). (3) Goal 3: how-to
-final, the trip's books on the shelf and opened offline on both devices; Apple Books fallback if not passed by Mon 14.
-**Needs Nick:** the tests, spikey's sign-in and the trip's books.
+**State (8 Dec 2026):** Books library **built: all three goals passed** (brief: spike-chilli-network
+`briefs/BOOKS-LIBRARY-BRIEF.md`; record: `briefs/BOOKS-LIBRARY-PROGRESS.md`). calibre runs as the Portainer stack
+`calibre`; Readest reads it on the iPad, iPhone and spikey, with the shelf and place synced through Readest's free cloud
+(no VPN needed away); calibre's `/kosync` is a dormant backup. How-to + setup card: spike-chilli-network `docs/`.
+Board #3 `E8.F5` Done.
+**Next (Nick's rulings, 8 Dec; the Helm schedules them):** a books-consolidation session after the trip; on the Helm's
+list: the library's backups + its own share, audiobooks, LazyLibrarian, a calibre desktop name + Hub tiles, `reader`
+back to read-only, chilli's Readest. The rest of this repo's roadmap: `PLAN.md`.
+**Needs Nick:** nothing for the books before the trip (add books to the shelf as needed).
 **Blockers:** none.

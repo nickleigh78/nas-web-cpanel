@@ -10,6 +10,10 @@ Plan-of-record: PLAN.md · Research + the build-vs-adopt decision: docs/RESEARCH
 Phase/Status: **MVP build (autonomous)** — decision made (adopt Portainer engine +
   build a curated Spike-Chilli catalog + optional thin panel). See PROGRESS.md.
 
+**Books library (board #3 E8.F5): built 8 Dec 2026.** The Portainer stack `calibre` (`catalog/stacks/calibre.yml`)
+  serves the library; Readest reads it on the iPad, iPhone and spikey. Record: `briefs/BOOKS-LIBRARY-PROGRESS.md`.
+  Last session: "M1 - Opus - nas-web-cpanel - Books Library" (6–8 Dec), all three goals passed.
+
 ## The decision in one line
 Do NOT reinvent cPanel/Softaculous. **Adopt Portainer CE** (proven on DSM,
 management + custom app-template catalog) and **build the tailored piece**: a curated
