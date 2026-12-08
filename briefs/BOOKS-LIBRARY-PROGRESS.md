@@ -229,3 +229,13 @@ fallback only if Readest's test hasn't passed by Mon 14.
   (spike-chilli-network, see git log).
 - **chilli deferred** (Nick, 8 Dec: "i'll leave chilli setup till i return"): steps 1, 2 and 4 after the trip, no
   sign-in. To the close-out list. Home library can't be reached with WireGuard off (Nick, office, as expected).
+
+## Goal 3: ready for the trip
+- **iPhone:** reading sync through the NAS disconnected (Nick, 8 Dec). Readest's cloud is now the only sync on the iPad,
+  iPhone and spikey; calibre's `/kosync` stays available as a backup (step 3 of the setup card).
+- **The trip's books:** Nick added 4 books to the shelf (8 Dec) and will add more as needed: "i know the process works."
+- **How-to final** (spike-chilli-network `docs/books-library-howto.md`, see git log); setup card current.
+- **Done-test accepted by Nick, 8 Dec:** "i am happy to approve goal3 done-test with these results and come back to you
+  if there are any further issues when adding items." Checked on the way: books open offline (airplane mode, iPad, 7 Dec)
+  and arrive by Readest's cloud on all three devices with no VPN (8 Dec). Not separately reported: each trip book opened
+  in airplane mode on each device. The Apple Books fallback isn't needed. **Goal 3 done.**
