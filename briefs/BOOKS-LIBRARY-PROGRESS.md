@@ -213,3 +213,10 @@ fallback only if Readest's test hasn't passed by Mon 14.
   shows only **Online Library**, with no catalog (Readest's docs say catalog URLs sync; maybe the iPad's catalog, added
   before sign-in, never uploaded). Added by hand instead. Reading sync through the NAS left off on spikey, so the
   no-VPN test proves Readest's cloud alone.
+- **spikey's Home library** (Nick, office, VPN on): the Mac shows **+** → **Online Library** → My Catalogs → **Add
+  Catalog** (Nick's screenshot: "No catalogs yet", Popular Catalogs below). Added by hand, opened, a 4th book added and
+  downloaded.
+- **No-VPN test passed** (Nick, 8 Dec, office): spikey on the iPhone hotspot with **WireGuard off** read one of the shelf
+  books and synced; the **iPhone downloaded the new book** (added on spikey) from Readest's cloud and **took the place
+  read on spikey with no VPN**. spikey has no reading sync through the NAS, so the place came through Readest's cloud
+  alone. Readest's cloud carries the shelf and the place on any connection.
