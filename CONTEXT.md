@@ -7,7 +7,9 @@ Role: A **cPanel + Softaculous equivalent for the DS1522+** — manage the NAS a
   2026-07-24 from the D8 decision in `../nickleigh-info-local`.
 Parent planning: ../spike-chilli-network/instructions/master-doc.md
 Plan-of-record: PLAN.md · Research + the build-vs-adopt decision: docs/RESEARCH.md
-Phase/Status: **MVP build (autonomous)** — decision made (adopt Portainer engine +
+Phase/Status: **In production**: Portainer 2.45.3 LTS live since 11 Nov (`86d5ab9`); catalog stacks live:
+  invoiceninja (`3ffee60`) and calibre (`2316140`). Earlier status (historical, superseded by `86d5ab9`):
+  **MVP build (autonomous)** — decision made (adopt Portainer engine +
   build a curated Spike-Chilli catalog + optional thin panel). See PROGRESS.md.
 
 **Books library (board #3 E8.F5): built 8 Dec 2026.** The Portainer stack `calibre` (`catalog/stacks/calibre.yml`)
